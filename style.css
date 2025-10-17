@@ -1,0 +1,96 @@
+/* General layout */
+body {
+  background-color: #f3f4f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  font-family: "Inter", sans-serif;
+  margin: 0;
+}
+
+/* Calculator container */
+.calculator {
+  width: 100%;
+  max-width: 400px;
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  margin: 0 16px;
+}
+
+/* Screen */
+.screen {
+  padding: 20px;
+  text-align: right;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  min-height: 120px;
+}
+.expression {
+  color: #6b7280;
+  font-size: 1.2rem;
+  height: 30px;
+  white-space: nowrap;
+  overflow-x: auto;
+}
+.result {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-top: 8px;
+  overflow-x: auto;
+}
+
+/* Buttons grid */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+  background: #f9fafb;
+  padding: 12px;
+}
+
+/* Button base style */
+button {
+  border: none;
+  padding: 16px;
+  font-size: 1rem;
+  font-weight: 500;
+  background: white;
+  color: #374151;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1),
+              0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+              0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+button:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Special buttons */
+.gray {
+  background: #e5e7eb;
+  color: #1f2937;
+}
+.green {
+  background: #d1fae5;
+  color: #065f46;
+}
+.yellow {
+  background: #fef3c7;
+  color: #92400e;
+}
+.zero {
+  grid-column: span 2;
+}
